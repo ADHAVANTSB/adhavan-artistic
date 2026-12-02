@@ -8,6 +8,7 @@ import {
   INITIAL_FORM_STATE,
   REQUIRED_FIELDS,
 } from "@/constants/contact-constants";
+import { CONTACT_EMAIL } from "@/constants/social-constants";
 import {
   type AlertState,
   type AlertType,
@@ -56,6 +57,26 @@ export const useContactForm = () => {
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(formData),
         });
+        const isJson = response.headers
+          .get("content-type")
+          ?.includes("application/json");
+
+        // Static hosting has no API route; hand the message to the visitor's mail app.
+        if (!response.ok && !isJson) {
+          const subject = encodeURIComponent(
+            `Portfolio contact from ${formData.name}`
+          );
+          const body = encodeURIComponent(
+            `${formData.message}\n\nBudget: ${formData.budget || "Not specified"}\nEmail: ${formData.email}`
+          );
+          window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+          showAlert(
+            "success",
+            "Opening your email app so you can send this directly."
+          );
+          return;
+        }
+
         const data = (await response.json().catch(() => ({}))) as {
           error?: string;
         };
