@@ -12,6 +12,7 @@ import {
   HERO_NAME,
   HERO_ROLE,
 } from "@/constants/hero-constants";
+import { CONTACT_PHONE } from "@/constants/social-constants";
 import { SERVICES } from "@/constants/services-constants";
 import { SKILL_CHIPS } from "@/constants/skills-constants";
 
@@ -25,6 +26,7 @@ const person = {
   description: SITE_DESCRIPTION,
   url: SITE_URL,
   email: `mailto:${CONTACT_POINT_EMAIL}`,
+  telephone: CONTACT_PHONE,
   image: `${SITE_URL}/og.jpg`,
   address: {
     "@type": "PostalAddress",
@@ -88,7 +90,7 @@ const profilePage = {
 const professionalService = {
   "@type": "ProfessionalService",
   "@id": `${SITE_URL}/#service`,
-  name: `${HERO_NAME} Web & Mobile Development`,
+  name: `${HERO_NAME} .NET Full Stack Development`,
   url: SITE_URL,
   provider: { "@id": `${SITE_URL}/#person` },
   areaServed: "Worldwide",

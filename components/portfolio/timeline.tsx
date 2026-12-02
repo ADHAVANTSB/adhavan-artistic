@@ -108,7 +108,7 @@ export const Timeline: FC<TimelineProps> = ({ data }) => {
         transition={{ duration: 0.7, delay: 0.05 }}
         className="text-heading mt-3 max-w-3xl"
       >
-        A track record of <span className="text-gradient">shipping & leading.</span>
+        A track record of <span className="text-gradient">building reliable software.</span>
       </motion.h2>
 
       <div ref={ref} className="relative pb-20 mt-8">

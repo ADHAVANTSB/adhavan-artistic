@@ -1,19 +1,19 @@
 import { type Stat } from "@/types/portfolio-types";
 
-export const HERO_NAME = "Hasnain Irfan";
+export const HERO_NAME = "Adhavan T S B";
 
-export const HERO_ROLE = "Senior Software Engineer";
+export const HERO_ROLE = "Software Engineer";
 
-export const HERO_LOCATION = "Karachi, Pakistan";
+export const HERO_LOCATION = "Chennai, India";
 
 export const HERO_TAGLINE =
-  "I architect scalable web & mobile products with React, Next.js and Node.js, turning complex ideas into shipped, revenue-ready software.";
+  "I build enterprise-grade web applications with Angular, C#, ASP.NET Core and Microsoft Azure, turning complex requirements into reliable products.";
 
 export const FLIP_WORDS = ["Scalable", "Modern", "Reliable"];
 
 export const STATS: Stat[] = [
-  { value: "5+", label: "Years building products" },
-  { value: "20+", label: "Shipped projects" },
-  { value: "1k+", label: "End users served" },
-  { value: "40%", label: "Avg. productivity lift" },
+  { value: "2+", label: "Years building products" },
+  { value: "6", label: "Featured projects" },
+  { value: ".NET", label: "Core specialization" },
+  { value: "Azure", label: "Cloud & AI services" },
 ];

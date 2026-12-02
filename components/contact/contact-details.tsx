@@ -5,6 +5,7 @@ import { motion } from "motion/react";
 import { revealProps } from "@/animations/scroll-animations";
 import {
   CONTACT_EMAIL,
+  CONTACT_PHONE,
   HERO_LOCATION,
 } from "@/constants/portfolio-constants";
 import { ContactInfoCard } from "./contact-info-card";
@@ -17,9 +18,8 @@ export const ContactDetails: FC = () => (
       <span className="text-gradient">Let&apos;s ship it.</span>
     </h2>
     <p className="mt-4 leading-relaxed text-neutral-400">
-      Whether you&apos;re launching something new, scaling what you have, or
-      rescuing a stuck project, drop me a line and I&apos;ll get back within 24
-      hours.
+      Whether you&apos;re hiring for a full-stack role or building something new,
+      drop me a line and I&apos;ll get back within 24 hours.
     </p>
 
     <div className="mt-8 space-y-4">
@@ -37,9 +37,10 @@ export const ContactDetails: FC = () => (
         gradient="from-aqua/30 to-mint/30"
       />
       <ContactInfoCard
-        icon="⏱"
-        label="Response Time"
-        value="Usually within 24 hours"
+        icon="☎"
+        label="Phone"
+        value={CONTACT_PHONE}
+        href={`tel:${CONTACT_PHONE.replace(/\s+/g, "")}`}
         gradient="from-royal/30 to-fuchsia/30"
       />
     </div>

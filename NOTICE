@@ -5,8 +5,9 @@ The MIT license in LICENSE covers the SOURCE CODE of this project only.
 It does not grant any rights to the following, which are included so the
 demo site renders but are not the author's to relicense:
 
-  * Personal content: the name "Hasnain Irfan", biography, project
-    descriptions, testimonials, work history and the resume PDF.
+  * Personal content: names, biographies, project descriptions, testimonials
+    and work history included in this deployment belong to Adhavan T S B.
+    The original template was created by Hasnain Irfan.
 
   * The 3D model in public/models/, which is third-party work sourced from
     Sketchfab and carries its own license and attribution requirement.

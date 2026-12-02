@@ -25,18 +25,17 @@ export const AboutBio: FC = () => {
         {HERO_NAME} · {HERO_LOCATION}
       </h3>
       <p className="text-base leading-relaxed text-neutral-300 md:text-lg">
-        I&apos;m a Senior Software Engineer with{" "}
-        <span className="font-semibold text-white">5+ years</span> of experience
-        designing and shipping production-grade web and mobile products. I lead
-        with clean code, sharp problem-solving and a deep care for the user
-        experience.
+        I&apos;m a Software Engineer with{" "}
+        <span className="font-semibold text-white">2+ years</span> of experience
+        building enterprise-grade web applications with Angular, TypeScript, C#
+        and Microsoft Azure. I turn complex requirements into reliable,
+        scalable products.
       </p>
       <p className="mt-4 leading-relaxed text-neutral-400">
-        From <span className="text-white">Front-End Developer</span> to{" "}
-        <span className="text-white">Junior Team Lead</span>, and now{" "}
-        <span className="text-white">Senior Software Engineer at Getweys</span>,
-        I&apos;ve led teams, mentored developers, and contributed to architecture
-        decisions that kept codebases scalable and maintainable.
+        From <span className="text-white">GenAI Trainee at PALGenie</span> to{" "}
+        <span className="text-white">Software Engineer at TechStar Group</span>,
+        I&apos;ve built .NET APIs, Angular interfaces and cloud integrations for
+        healthcare and enterprise applications.
       </p>
 
       <div className="mt-8 flex flex-wrap gap-3">

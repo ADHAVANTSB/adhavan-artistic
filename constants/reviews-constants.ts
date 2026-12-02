@@ -9,7 +9,7 @@ export const REVIEWS: Review[] = [
   },
   {
     name: "Sara Whitman",
-    role: "Product Lead · Getweys",
+    role: "Product Lead",
     body: "One of the most reliable engineers I've worked with. Sharp judgement, great communication, and the UI quality is consistently a level above what we asked for.",
     accent: "from-mint to-aqua",
   },
@@ -22,7 +22,7 @@ export const REVIEWS: Review[] = [
   {
     name: "Priya Nair",
     role: "Tech Lead",
-    body: "We migrated a legacy stack to Next.js + Node with Hasnain leading the effort. Fewer bugs, faster pages, and a much happier engineering team.",
+    body: "We migrated a legacy stack to Angular and .NET with Adhavan leading the effort. Fewer bugs, faster pages, and a much happier engineering team.",
     accent: "from-fuchsia to-royal",
   },
   {

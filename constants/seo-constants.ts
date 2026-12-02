@@ -2,7 +2,7 @@ import { HERO_LOCATION, HERO_NAME, HERO_ROLE } from "./hero-constants";
 import { CONTACT_EMAIL, MY_SOCIALS } from "./social-constants";
 
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.hasnainirfan.com"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://adhavan-artistic.vercel.app"
 ).replace(/\/$/, "");
 
 export const absoluteUrl = (path: string) =>
@@ -13,10 +13,10 @@ export const SITE_NAME = `${HERO_NAME} | ${HERO_ROLE}`;
 export const SITE_TITLE = `${HERO_NAME} | ${HERO_ROLE}`;
 
 export const SITE_DESCRIPTION =
-  "Senior Software Engineer with 5+ years building scalable web and mobile products in React, Next.js and Node.js. Open to freelance and contract work.";
+  "Software Engineer with 2+ years of experience building enterprise web applications with Angular, C#, ASP.NET Core, .NET 8, SQL Server and Microsoft Azure.";
 
 export const SITE_TAGLINE =
-  "Scalable web & mobile products built with React, Next.js and Node.js.";
+  "Enterprise web applications built with Angular, .NET and Microsoft Azure.";
 
 export const OG_IMAGE = "/og.jpg";
 export const OG_IMAGE_ALT = `${HERO_NAME}, ${HERO_ROLE} portfolio`;
@@ -37,25 +37,27 @@ export const GOOGLE_SITE_VERIFICATION =
 export const SITE_KEYWORDS = [
   HERO_NAME,
   "Software Engineer",
-  "Senior Software Engineer",
+  ".NET Full Stack Developer",
+  "Angular Developer",
+  "C# Developer",
+  "ASP.NET Core",
+  ".NET 8",
+  "Azure Developer",
+  "Microservices",
+  "SQL Server",
   "Full Stack Developer",
-  "Next.js Developer",
-  "React Developer",
-  "React Native Developer",
-  "Node.js Developer",
-  "Frontend Developer",
   "Web Developer Portfolio",
-  "Freelance Developer",
   "Hire Software Engineer",
   HERO_LOCATION,
-  "Pakistan",
+  "Chennai",
+  "India",
   "Remote Developer",
 ];
 
-export const HOME_TITLE = `${HERO_NAME} | ${HERO_ROLE} & Next.js Developer`;
+export const HOME_TITLE = `${HERO_NAME} | Software Engineer & .NET Full Stack Developer`;
 
 export const HOME_DESCRIPTION =
-  "Senior Software Engineer in Karachi building scalable web, mobile and API products with React, Next.js and Node.js. Open to freelance and contract work.";
+  "Software Engineer in Chennai building enterprise web applications with Angular, C#, ASP.NET Core, .NET 8, SQL Server and Microsoft Azure.";
 
 export const ADMIN_TITLE = "Contact submissions";
 
@@ -71,7 +73,7 @@ export const SITE_SECTIONS = [
   {
     name: "Home",
     hash: "#home",
-    description: `${HERO_NAME}, ${HERO_ROLE} building scalable web and mobile products.`,
+    description: `${HERO_NAME}, ${HERO_ROLE} building enterprise web applications.`,
   },
   {
     name: "About",
@@ -82,13 +84,13 @@ export const SITE_SECTIONS = [
     name: "Services",
     hash: "#services",
     description:
-      "Web applications, cross-platform mobile apps, APIs and technical consulting for startups and product teams.",
+      "Enterprise web applications, .NET APIs, Azure cloud integrations and data reporting.",
   },
   {
     name: "Work",
     hash: "#work",
     description:
-      "Selected projects and case studies built with React, Next.js, React Native and Node.js.",
+      "Selected projects built with Angular, C#, ASP.NET Core, Azure and Python.",
   },
   {
     name: "Testimonials",
@@ -98,7 +100,7 @@ export const SITE_SECTIONS = [
   {
     name: "Contact",
     hash: "#contact",
-    description: `Get in touch with ${HERO_NAME} about freelance, contract or full-time work.`,
+    description: `Get in touch with ${HERO_NAME} about software engineering roles and projects.`,
   },
 ] as const;
 

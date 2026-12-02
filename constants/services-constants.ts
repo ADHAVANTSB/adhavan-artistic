@@ -3,50 +3,50 @@ import { type Service } from "@/types/portfolio-types";
 export const SERVICES: Service[] = [
   {
     id: 1,
-    title: "Web Applications",
+    title: "Enterprise Web Applications",
     description:
-      "Production-grade Next.js & React apps that are fast, accessible, SEO-friendly and built to scale.",
+      "Angular and TypeScript front ends backed by secure, scalable .NET services for enterprise workflows.",
     icon: "/assets/logos/react.svg",
     bullets: [
-      "Landing pages & marketing sites",
-      "Dashboards & SaaS platforms",
-      "Server rendering & edge runtime",
+      "Angular SPAs & dashboards",
+      "Responsive, accessible interfaces",
+      "Enterprise workflow UI",
     ],
   },
   {
     id: 2,
-    title: "Mobile Apps",
+    title: ".NET APIs & Microservices",
     description:
-      "Cross-platform mobile apps with React Native + Expo, polished UI and native-grade performance.",
+      "ASP.NET Core and .NET 8 APIs built with clean architecture, Entity Framework Core and SQL Server.",
     icon: "/assets/logos/react.svg",
     bullets: [
-      "iOS & Android from one codebase",
-      "Push notifications & deep links",
-      "Offline-first patterns",
+      "REST API design & integration",
+      "Microservices & authentication",
+      "Entity Framework Core data access",
     ],
   },
   {
     id: 3,
-    title: "Admin Panels & CMS",
+    title: "Azure Cloud & AI",
     description:
-      "Powerful internal tools and admin portals with reusable components and role-based access.",
+      "Cloud integrations and AI-powered document workflows built on Microsoft Azure services.",
     icon: "/assets/logos/tailwindcss.svg",
     bullets: [
-      "Bespoke admin dashboards",
-      "Data tables, filters & exports",
-      "Auth, roles & permissions",
+      "Azure Functions & Blob Storage",
+      "Azure SQL & App Services",
+      "Azure Form Recognizer",
     ],
   },
   {
     id: 4,
-    title: "APIs & Backends",
+    title: "Data & Reporting",
     description:
-      "Robust Node.js / Express APIs with SQL or MongoDB, cron jobs, and clean integration patterns.",
+      "Reliable data pipelines and reporting with Microsoft Fabric, Power BI and SQL Server.",
     icon: "/assets/logos/javascript.svg",
     bullets: [
-      "REST API design & docs",
-      "Database modelling (SQL & NoSQL)",
-      "Background jobs & webhooks",
+      "ADF to Microsoft Fabric migration",
+      "Power BI reporting dashboards",
+      "SQL Server data modelling",
     ],
   },
 ];

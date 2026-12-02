@@ -55,7 +55,7 @@ export const HeroText: FC = () => {
           className="reveal text-3xl lg:text-4xl font-semibold text-neutral-300"
           style={delay(0.33)}
         >
-          web & mobile products.
+          web applications.
         </p>
 
         <div className="reveal flex flex-wrap gap-4 mt-10" style={delay(0.4)}>
@@ -108,7 +108,7 @@ export const HeroText: FC = () => {
           className="reveal text-3xl font-semibold text-neutral-300"
           style={delay(0.33)}
         >
-          web & mobile apps.
+          web applications.
         </p>
 
         <div

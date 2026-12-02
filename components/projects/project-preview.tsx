@@ -38,6 +38,9 @@ export const ProjectPreview: FC<ProjectPreviewProps> = ({
     pointerY.set(0.5);
   };
 
+  const canEmbed =
+    Boolean(project.href) && !project.href.includes("github.com");
+
   return (
     <div className="order-1 lg:order-2 lg:col-span-7">
       <div style={{ perspective: "1400px" }} className="relative">
@@ -66,7 +69,8 @@ export const ProjectPreview: FC<ProjectPreviewProps> = ({
               className="pointer-events-none select-none object-cover object-top"
             />
           ) : (
-            showPreview && (
+            showPreview &&
+            canEmbed && (
               <iframe
                 src={project.href}
                 title={project.title}
@@ -102,23 +106,29 @@ export const ProjectPreview: FC<ProjectPreviewProps> = ({
                   <span className="relative h-1.5 w-1.5 rounded-full bg-mint" />
                 </span>
               )}
-              {project.image ? "Preview" : "Live Preview"}
+              {project.image
+                ? "Preview"
+                : canEmbed
+                  ? "Live Preview"
+                  : "Case Study"}
             </span>
             <span className={`${BADGE} text-white/70`}>
               {formatCounter(index, total)}
             </span>
           </div>
 
-          <a
-            href={project.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ transform: "translateZ(80px)" }}
-            className="absolute bottom-5 right-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-black/50 px-4 py-2 text-xs text-white backdrop-blur-md hover:border-white/40"
-          >
-            <span>Open Site</span>
-            <span aria-hidden>↗</span>
-          </a>
+          {project.href && (
+            <a
+              href={project.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ transform: "translateZ(80px)" }}
+              className="absolute bottom-5 right-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-black/50 px-4 py-2 text-xs text-white backdrop-blur-md hover:border-white/40"
+            >
+              <span>View Project</span>
+              <span aria-hidden>↗</span>
+            </a>
+          )}
 
           <div
             style={{ transform: "translateZ(50px)" }}
